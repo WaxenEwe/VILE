@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dnfg4g5nj0mf1"]
+
+[ext_resource type="Script" uid="uid://bgl3gt7rkj00i" path="res://scripts/hook.gd" id="1_p5w6b"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_7o7uu"]
+size = Vector3(0.5, 0.5, 0.2)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_p5w6b"]
+radius = 0.1
+
+[node name="GrappleHook" type="Area3D" unique_id=385009214]
+collision_layer = 4
+script = ExtResource("1_p5w6b")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1668494837]
+mesh = SubResource("BoxMesh_7o7uu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=494203251]
+shape = SubResource("SphereShape3D_p5w6b")
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=14126711]
+target_position = Vector3(0, 0, -1)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

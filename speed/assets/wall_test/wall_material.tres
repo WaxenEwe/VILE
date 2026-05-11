@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bv0uqt2vqv1oo"]
+
+[ext_resource type="Texture2D" uid="uid://b2hij0eus8xqn" path="res://assets/wall/Planks023A_1K-JPG_Color.jpg" id="1_yia6b"]
+[ext_resource type="Texture2D" uid="uid://baa5e4rt5mfta" path="res://assets/wall/Planks023A_1K-JPG_NormalGL.jpg" id="2_j17mt"]
+[ext_resource type="Texture2D" uid="uid://7ocwpwvtwlpn" path="res://assets/wall/Planks023A_1K-JPG_Roughness.jpg" id="3_08q74"]
+
+[resource]
+albedo_texture = ExtResource("1_yia6b")
+roughness_texture = ExtResource("3_08q74")
+normal_enabled = true
+normal_texture = ExtResource("2_j17mt")
+uv1_scale = Vector3(2, 2, 2)

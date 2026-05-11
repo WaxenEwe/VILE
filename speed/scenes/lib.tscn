@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://da3h0itboj60a"]
+
+[ext_resource type="PackedScene" uid="uid://kn7ugqlbjwl2" path="res://scenes/floor.tscn" id="1_n1yuv"]
+[ext_resource type="PackedScene" uid="uid://ba7phmhoe52ec" path="res://scenes/wall.tscn" id="2_fgigy"]
+
+[node name="lib" type="Node3D" unique_id=387816425]
+
+[node name="floor" parent="." unique_id=59444551 instance=ExtResource("1_n1yuv")]
+
+[node name="wall" parent="." unique_id=1118671157 instance=ExtResource("2_fgigy")]

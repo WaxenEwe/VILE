@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cxyvr8tju34pu"]
+
+[ext_resource type="Script" uid="uid://bm2kiaae1aklw" path="res://scripts/grapple.gd" id="1_d3daa"]
+
+[node name="grapple" type="Node3D" unique_id=1813347544]
+script = ExtResource("1_d3daa")
+
+[node name="ray" type="RayCast3D" parent="." unique_id=416625233]
+transform = Transform3D(1, 0, 0, 0, 0.02792158, -0.9996101, 0, 0.9996101, 0.02792158, 0, 0, 0)
